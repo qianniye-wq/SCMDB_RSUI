@@ -1,20 +1,20 @@
 {
-  "version": "5.0.0-ptu.13371922",
+  "version": "5.0.0-live.13486822",
   "sourceLanguage": "en",
   "targetLanguage": "unknown",
-  "keyCount": 5188,
+  "keyCount": 5284,
   "stats": {
-    "total": 5188,
-    "translated": 3299,
+    "total": 5284,
+    "translated": 3258,
     "missing": 2,
-    "noLocKey": 1887,
+    "noLocKey": 2024,
     "placeholderFallback": 0,
     "lengthFallback": 0,
     "mismatch": 0,
     "communityUiHits": 0,
     "communityUiUnknown": 0,
     "communityUiOverridden": 0,
-    "uiUntranslated": 60,
+    "uiUntranslated": 80,
     "missingKeys": [
       "CriminalGuild_RepUI_Name",
       "UDM_LocalDelivery_desc"
@@ -24,10 +24,20 @@
     "communityUiUnknownKeys": [],
     "communityUiOverriddenKeys": [],
     "uiUntranslatedKeys": [
+      "scmdb_ui_board_accept_at",
+      "scmdb_ui_board_also",
+      "scmdb_ui_board_career_note",
+      "scmdb_ui_board_notice_note",
+      "scmdb_ui_board_noticeboard",
+      "scmdb_ui_board_reach",
+      "scmdb_ui_board_terminal",
       "scmdb_ui_fab_dismantle_blacklist_filter_exclude_tt",
       "scmdb_ui_fab_dismantle_blacklist_filter_include_tt",
       "scmdb_ui_fab_dismantle_blacklist_filter_off_tt",
       "scmdb_ui_fab_dismantle_blacklist_material_tt",
+      "scmdb_ui_fab_dismantle_blacklist_note",
+      "scmdb_ui_fab_dismantle_blacklist_note_short",
+      "scmdb_ui_fab_dismantle_blacklist_note_tt",
       "scmdb_ui_fab_preset_base",
       "scmdb_ui_fab_preset_base_tt",
       "scmdb_ui_fab_preset_max",
@@ -43,8 +53,14 @@
       "scmdb_ui_fab_slider_snap",
       "scmdb_ui_fab_slider_snap_tt",
       "scmdb_ui_stat_ammo_speed",
+      "scmdb_ui_stat_biochemical_dmg_per_shot",
+      "scmdb_ui_stat_detonation_suffix",
+      "scmdb_ui_stat_distortion_dmg_per_shot",
+      "scmdb_ui_stat_dmg_per_shot",
       "scmdb_ui_stat_dps",
+      "scmdb_ui_stat_energy_dmg_per_shot",
       "scmdb_ui_stat_fire_rate",
+      "scmdb_ui_stat_heat_per_shot",
       "scmdb_ui_stat_mag_tt",
       "scmdb_ui_stat_phys_dmg_per_shot",
       "scmdb_ui_stat_range_suffix",
@@ -52,11 +68,14 @@
       "scmdb_ui_stat_recoil_smooth",
       "scmdb_ui_stat_recoil_yaw",
       "scmdb_ui_stat_spread",
+      "scmdb_ui_stat_stun_dmg_per_shot",
+      "scmdb_ui_stat_thermal_dmg_per_shot",
       "scmdb_ui_tag_ace",
       "scmdb_ui_tag_ace_suppressed",
       "scmdb_ui_tag_ace_suppressed_full",
       "scmdb_ui_tag_ace_suppressed_tt",
       "scmdb_ui_tag_ace_tt",
+      "scmdb_ui_tag_board",
       "scmdb_ui_tag_cargo_tt",
       "scmdb_ui_tag_chain",
       "scmdb_ui_tag_chain_member_tt",
@@ -73,6 +92,7 @@
       "scmdb_ui_tag_multi_tt",
       "scmdb_ui_tag_new",
       "scmdb_ui_tag_new_tt",
+      "scmdb_ui_tag_notice",
       "scmdb_ui_tag_prereq",
       "scmdb_ui_tag_ship_friendly_tt",
       "scmdb_ui_tag_ship_hostile_tt",
@@ -470,10 +490,6 @@
     "Local_DownloadSingle_Title_001": {
       "en": "Beat The Gold-Digger",
       "tr": "Local_DownloadSingle_Title_001="
-    },
-    "Local_CourierSingle_Title_018": {
-      "en": "Beer Run",
-      "tr": "Local_CourierSingle_Title_018="
     },
     "TheCollector_Recipes_Title_GMNI_LMG": {
       "en": "Big Style LMG",
@@ -1143,10 +1159,6 @@
       "en": "Disable Headhunter Comm Towers",
       "tr": "CFP_SabotageRelays_HH_001_Title="
     },
-    "cfp_sabotage_generators_VE_title_001": {
-      "en": "Disable Outlaw Stronghold at [LOCATION]",
-      "tr": "cfp_sabotage_generators_VE_title_001="
-    },
     "TheCollector_Recipes_Title_Molten": {
       "en": "Do Lava Suit",
       "tr": "TheCollector_Recipes_Title_Molten="
@@ -1198,10 +1210,6 @@
     "Battaglia_RPT_ScanMine_05_title": {
       "en": "Efficient Miners Wanted",
       "tr": "Battaglia_RPT_ScanMine_05_title="
-    },
-    "Headhunters_DefendLocation_VE_Title_001": {
-      "en": "Eliminate Annoyance",
-      "tr": "Headhunters_DefendLocation_VE_Title_001="
     },
     "cfp_bombingrun_E_title_001": {
       "en": "Eliminate Fuel Stores",
@@ -1267,10 +1275,6 @@
       "en": "Exciting New Opportunities with Foxwell Enforcement",
       "tr": "Foxwell_Mercenary_Intro_title_001="
     },
-    "Eckhart_EscortShips_E_title": {
-      "en": "Executive Protection Detail",
-      "tr": "Eckhart_EscortShips_E_title="
-    },
     "EckhartSecurity_EliminateAll_DC_Title_001": {
       "en": "Expel Outlaws",
       "tr": "EckhartSecurity_EliminateAll_DC_Title_001="
@@ -1286,10 +1290,6 @@
     "RedWind_HaulCargo_MultiToSingle_title_01": {
       "en": "Senior Hauler Needed for Large Shipment",
       "tr": "RedWind_HaulCargo_MultiToSingle_title_01="
-    },
-    "Eckhart_EscortShips_M_title": {
-      "en": "Experienced Protection Detail Needed",
-      "tr": "Eckhart_EscortShips_M_title="
     },
     "cfp_maintenance_H_title_001": {
       "en": "Extensive Repairs Needed: Yang's Place",
@@ -1507,10 +1507,6 @@
       "en": "Help defend [LOCATION] from Headhunters",
       "tr": "cfp_ChainElimAll_1C_HHAttack_M_title_001="
     },
-    "Headhunters_DefendLocation_H_Title_001": {
-      "en": "Help Headhunters at [LOCATION]",
-      "tr": "Headhunters_DefendLocation_H_Title_001="
-    },
     "headhunters_defendship_VLRT_PA_title_001": {
       "en": "Help Headhunters Prospect",
       "tr": "headhunters_defendship_VLRT_PA_title_001="
@@ -1636,7 +1632,7 @@
       "tr": "CFP_Delivery_Outpost_title_001="
     },
     "CFP_Delivery_Outpost_Multi_title_001": {
-      "en": "Inter-Outpost Delivery at Jackson's Swap - Multiple Boxes",
+      "en": "Inter-Outpost Delivery at [DESTINATION] - Multiple Boxes",
       "tr": "CFP_Delivery_Outpost_Multi_title_001="
     },
     "Intersec_ShipWaveAttack_S_Van_Title_001": {
@@ -1746,10 +1742,6 @@
     "headhunters_EliminateSpecific_Generic_E_title_001": {
       "en": "Kill the king",
       "tr": "headhunters_EliminateSpecific_Generic_E_title_001="
-    },
-    "headhunters_sabotage_generators_multi_M_title_001": {
-      "en": "Knock Power Out",
-      "tr": "headhunters_sabotage_generators_multi_M_title_001="
     },
     "Covalex_RecoverCargo_Hard_Title": {
       "en": "Large Covalex Shipment Needs Recovering",
@@ -1974,10 +1966,6 @@
     "EckhartSecurity_RecoverCargo_VeryEasy_Title": {
       "en": "Low Risk Cargo Retrieval",
       "tr": "EckhartSecurity_RecoverCargo_VeryEasy_Title="
-    },
-    "Eckhart_EscortShips_VE_title": {
-      "en": "Low Risk Protection Detail",
-      "tr": "Eckhart_EscortShips_VE_title="
     },
     "Shubin_Industrial_HandMining_Pyro_H_PlanetarySystem_Title_001": {
       "en": "Lrg. Purchase Order: Hand Mined Materials",
@@ -2395,10 +2383,6 @@
       "en": "Orange Level Contract: Potential Security Threat",
       "tr": "Foxwell_SecurityPatrol_H_Title_001="
     },
-    "Foxwell_DefendLocation_H_Title_001": {
-      "en": "Orange Level Contract: Protect Our Client’s Interests",
-      "tr": "Foxwell_DefendLocation_H_Title_001="
-    },
     "Foxwell_ShipAmbush_H_title_001": {
       "en": "Orange Level Contract: Return the Favor",
       "tr": "Foxwell_ShipAmbush_H_title_001="
@@ -2406,10 +2390,6 @@
     "Foxwell_SecurityPatrol_M_Title_001": {
       "en": "Orange Level Contract: Security Patrol",
       "tr": "Foxwell_SecurityPatrol_M_Title_001="
-    },
-    "Foxwell_DefendLocation_M_Title_001": {
-      "en": "Orange Level Contract: Ship Protection Needed",
-      "tr": "Foxwell_DefendLocation_M_Title_001="
     },
     "Foxwell_ShipAmbush_M_title_001": {
       "en": "Orange Level Contract: Spring a Trap",
@@ -2647,10 +2627,6 @@
       "en": "Protect Location",
       "tr": "EckhartSecurity_Defend_M_Title_001="
     },
-    "Headhunters_DefendLocation_E_Title_001": {
-      "en": "Protect Our Site",
-      "tr": "Headhunters_DefendLocation_E_Title_001="
-    },
     "Intersec_DefendShip_Title_Hard_001": {
       "en": "Protect Vital Asset",
       "tr": "Intersec_DefendShip_Title_Hard_001="
@@ -2662,10 +2638,6 @@
     "cfp_EliminateSpecific_Generic_E_title_001": {
       "en": "Protection against [TARGET]",
       "tr": "cfp_EliminateSpecific_Generic_E_title_001="
-    },
-    "Eckhart_EscortShips_VH_title": {
-      "en": "Protection Detail Needed. High Risk.",
-      "tr": "Eckhart_EscortShips_VH_title="
     },
     "cfp_defendship_LRT_SB_title_001": {
       "en": "Provide Combat Support",
@@ -2943,10 +2915,6 @@
       "en": "Red Level Contract: Retrieve Cargo Haul",
       "tr": "Foxwell_HaulCargo_AToB_OLP_title_01="
     },
-    "Foxwell_DefendLocation_VH_Title_001": {
-      "en": "Red Level Contract: Save Ships at [LOCATION]",
-      "tr": "Foxwell_DefendLocation_VH_Title_001="
-    },
     "Foxwell_SecurityPatrol_S_Title_001": {
       "en": "Red Level Contract: Secure Threatened Space",
       "tr": "Foxwell_SecurityPatrol_S_Title_001="
@@ -2954,10 +2922,6 @@
     "foxwell_DefendShip_H_title_001": {
       "en": "Red Level Contract: Ship Under Attack",
       "tr": "foxwell_DefendShip_H_title_001="
-    },
-    "Foxwell_DefendLocation_S_Title_001": {
-      "en": "Red Level Contract: Support VIP Clients",
-      "tr": "Foxwell_DefendLocation_S_Title_001="
     },
     "Foxwell_ShipAmbush_S_title_001": {
       "en": "Red Level Contract: Surprise Attack",
@@ -3002,10 +2966,6 @@
     "RedWind_RecoverCargo_Medium_Title": {
       "en": "Red Wind Straightforward Cargo Recovery",
       "tr": "RedWind_RecoverCargo_Medium_Title="
-    },
-    "cfp_bombingrun_sabotage_generators_title_001": {
-      "en": "Reduce Outlaw's Operational Readiness",
-      "tr": "cfp_bombingrun_sabotage_generators_title_001="
     },
     "Highpoint_KillAnimals_OneType_title": {
       "en": "Reduce Overpopulation",
@@ -3066,10 +3026,6 @@
     "cfp_defendship_multi_VHRT_title_001": {
       "en": "Respond to Distress Beacon",
       "tr": "cfp_defendship_multi_VHRT_title_001="
-    },
-    "Headhunters_DefendLocation_S_Title_001": {
-      "en": "Restore Order at [LOCATION]",
-      "tr": "Headhunters_DefendLocation_S_Title_001="
     },
     "Intersec_BoardShip_ShatteredBlade_Title_001": {
       "en": "Retake Boarded Vessel",
@@ -3379,10 +3335,6 @@
       "en": "Secure Fuel Tanks From Rivals",
       "tr": "Headhunters_DefendDestructibleEntites_M_Title_001="
     },
-    "Headhunters_DefendLocation_M_Title_001": {
-      "en": "Secure Our Airspace",
-      "tr": "Headhunters_DefendLocation_M_Title_001="
-    },
     "EckhartSecurity_Defend_E_Title_001": {
       "en": "Secure Site",
       "tr": "EckhartSecurity_Defend_E_Title_001="
@@ -3478,10 +3430,6 @@
     "Headhunters_EliminateAll_PAF_H_title_001": {
       "en": "Show Them Who's Boss",
       "tr": "Headhunters_EliminateAll_PAF_H_title_001="
-    },
-    "headhunters_sabotage_generators_VE_title_001": {
-      "en": "Shut Off Power at [LOCATION]",
-      "tr": "headhunters_sabotage_generators_VE_title_001="
     },
     "Headhunters_SabotageRelays_CFP_001_Title": {
       "en": "Shutdown CFP’s Comms",
@@ -3678,10 +3626,6 @@
     "Hockrow_RecoverSingle_M_Title_001": {
       "en": "Stolen Item Recovery",
       "tr": "Hockrow_RecoverSingle_M_Title_001="
-    },
-    "Headhunters_DefendLocation_VH_Title_001": {
-      "en": "Stop Attack at [LOCATION]",
-      "tr": "Headhunters_DefendLocation_VH_Title_001="
     },
     "eckhart_defendship_MRT_title_001": {
       "en": "Stop Attack on High-Profile Client",
@@ -3887,9 +3831,9 @@
       "en": "Too Much Gun",
       "tr": "TheCollector_Recipes_Title_aparGatlingGun="
     },
-    "Eckhart_EscortShips_S_title": {
-      "en": "Top Tier Operator Needed",
-      "tr": "Eckhart_EscortShips_S_title="
+    "Hockrow_RecoverItem_Teachs_Title_001": {
+      "en": "Tools Stolen from Teach's",
+      "tr": "Hockrow_RecoverItem_Teachs_Title_001="
     },
     "Foxwell_EliminateSpecific_title_001": {
       "en": "Track Down [TARGET]",
@@ -3975,10 +3919,6 @@
       "en": "Urgent - Ship Under XenoThreat Attack",
       "tr": "Foxwell_X2_ShipDefend_Title="
     },
-    "UWC_Refuelling_BespokeCapital_Title": {
-      "en": "URGENT CAPITAL FLEET REFUEL",
-      "tr": "UWC_Refuelling_BespokeCapital_Title="
-    },
     "UWC_Refueling_multiple_med_title_001": {
       "en": "URGENT CONVOY REFUEL",
       "tr": "UWC_Refueling_multiple_med_title_001="
@@ -4062,10 +4002,6 @@
     "Covalex_Delivery_Stanton_VeryHard_Title_001": {
       "en": "Very Long Distance Covalex Delivery Stanton",
       "tr": "Covalex_Delivery_Stanton_VeryHard_Title_001="
-    },
-    "Eckhart_EscortShips_H_title": {
-      "en": "VIP Client Needs Protection",
-      "tr": "Eckhart_EscortShips_H_title="
     },
     "Local_CourierSingle_Title_009": {
       "en": "Vital Data Pickup at [LOCATION]",
@@ -4219,10 +4155,6 @@
       "en": "Yellow Level Contract: Clear Shipjacking Group",
       "tr": "Foxwell_ShipWaveAttack_ClearHostiles_Title_VE_001="
     },
-    "Foxwell_DefendLocation_E_Title_001": {
-      "en": "Yellow Level Contract: Defend [LOCATION]",
-      "tr": "Foxwell_DefendLocation_E_Title_001="
-    },
     "Foxwell_bombingrun_VE_title_001": {
       "en": "Yellow Level Contract: Limiting Potential Threat",
       "tr": "Foxwell_bombingrun_VE_title_001="
@@ -4246,10 +4178,6 @@
     "foxwell_DefendShip_E_title_001": {
       "en": "Yellow Level Contract: Ship Under Attack",
       "tr": "foxwell_DefendShip_E_title_001="
-    },
-    "Foxwell_DefendLocation_VE_Title_001": {
-      "en": "Yellow Level Contract: Stand Up to Aggressors",
-      "tr": "Foxwell_DefendLocation_VE_Title_001="
     },
     "Foxwell_ShipAmbush_E_title_001": {
       "en": "Yellow Level Contract: Surprise Strike",
@@ -4328,7 +4256,7 @@
       "tr": "headhunters_maintenance_local_E_desc_001,P="
     },
     "EckhartSecurity_KillSingle_Locked_E_Desc_001": {
-      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Threat Elimination \\nAPPROVAL CODE = NB-98\\n\\nFOR IMMEDIATE PROCESSING\\n\\nAfter shooting up a client's place a few days ago, we've managed to track down <EM4>[TARGET]</EM4> to where they're holed up nearby at <EM4>[LOCATION]</EM4>. \\n\\nI want you to go there, find a way into their \"\"safe space\"\" and make sure they can't hurt our client again.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
+      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Threat Elimination \\nAPPROVAL CODE = NB-98\\n\\nFOR IMMEDIATE PROCESSING\\n\\nAfter shooting up a client's place a few days ago, we've managed to track down <EM4>[TARGET]</EM4> to where they're holed up nearby at <EM4>[LOCATION]</EM4>. \\n\\nI want you to go there, find a way into their \"safe space\" and make sure they can't hurt our client again.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
       "tr": "EckhartSecurity_KillSingle_Locked_E_Desc_001="
     },
     "headhunters_killship_gen_vlrt_desc_001": {
@@ -4690,10 +4618,6 @@
     "Local_DownloadSingle_Desc_001": {
       "en": "You know what's worse than your dad dying? It's your dad dying and his young-enough-to-be-his-daughter widow cutting you out of the will. \\n\\nWe challenged her on it so she lawyered up and locked our dad's data on a server at <EM4>[LOCATION]</EM4>. The lawyer's got a reputation for employing low-level muscle for security, so we're looking for someone with the skills to break out the data and deliver it to <EM4>[DESTINATION]</EM4> to give us the leverage to get what we deserve.\\n\\nHoping you can help.\\n\\n[OWNER]",
       "tr": "Local_DownloadSingle_Desc_001="
-    },
-    "Local_CourierSingle_Desc_018": {
-      "en": "Our regular courier's ship is in the shop so we're looking for someone to take on a beer run out from <EM4>[LOCATION]</EM4>. You'll be making deliveries to a couple of locations in the area. After all, what's a relaxing break without a tasty beverage, right?\\n\\nCheers!\\n\\n<EM4>[OWNER]</EM4>",
-      "tr": "Local_CourierSingle_Desc_018="
     },
     "TheCollector_Recipes_Desc_GMNI_LMG": {
       "en": "Warriors should feel strong, yes? What makes you feel more very strong than looking amazing? Wikelo will make your gun look like different gun. Bring me item on list and I give to you. Bye.",
@@ -5367,10 +5291,6 @@
       "en": "Violence is never our first choice, but sometimes it must be used as a preventative measure.\\n\\nWe’re planning a strike on a Headhunter controlled outpost and need your help.\\n\\nWe need to make sure that if something goes wrong they won’t be able to call for backup and escalate the situation. That’s where you come in. We need you to head over to <EM4>[LOCATION]</EM4> and disable the communication towers. There should be a <EM4>control panel located at the top</EM4> of each tower that you can use to deactivate them.\\n\\nIf you’re able to do this, Citizens for Prosperity will be able to gain some vital ground in Pyro.\\n\\nIt’s also worth keeping in mind for future contracts that you can choose to take out the comms towers instead of risking a fight with reinforcement dropships.\\n\\nStay alert and stay safe.\\n\\nThank you,\\n\\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
       "tr": "CFP_SabotageRelays_HH_001_Desc="
     },
-    "cfp_sabotage_generators_VE_desc_001": {
-      "en": "Following a series of raids against Citizens for Prosperity aligned settlements, we believe we have traced those responsible back to [LOCATION].\\n\\nAttacking them directly will pose too great of a risk and most likely encourage aggressive reprisals. Instead, we believe that if their power generators were to be disable it could force them to settle somewhere else.\\n\\nDo you think you could handle it for us?\\n \\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
-      "tr": "cfp_sabotage_generators_VE_desc_001="
-    },
     "TheCollector_Recipes_Desc_Molten": {
       "en": "If you have armor, Wikelo can make it look warm. Good look for useful armor. Bring me things and will do.",
       "tr": "TheCollector_Recipes_Desc_Molten="
@@ -5422,10 +5342,6 @@
     "Battaglia_RPT_ScanMine_05_desc": {
       "en": "*********** People's Alliance ***********\\n******/ 'Stronger When United' /******\\n\\nRE: Efficient Miners Wanted\\n\\nWORK BRIEF: \\nNeed your help with something. If you could harvest [RESOURCES] [MINEABLETYPE]</EM4>, that would really help out our understanding of the current mineral levels in the system. [RARITY]\\n\\nAlso, if you're stuck of where to look or new to mining, <EM4>the United Resource Workers wrote a helpful journal that you should check out. It's in your mobi.</EM4>\\n\\nThanks in advance.\\n\\nPAYMENT:\\nStandard listed rate upon full area scan confirmation and extraction.\\n\\nAUTHORIZATION:\\nBattaglia, Recco",
       "tr": "Battaglia_RPT_ScanMine_05_desc="
-    },
-    "Headhunters_DefendLocation_VE_Desc_001": {
-      "en": "Headhunters flying in and out of <EM4>[LOCATION]</EM4> are being harassed by some aggressive upstarts. Need them dealt with before they become a real pain in the ass.   \\n\\nGet there and I’ll update you on what these pests are doing so you can hunt ‘em down. \\n\\nClear ‘em all out I’ll throw <EM4>2 Council Scrip</EM4> to whoever accepted this gig as a bonus.\\n\\n- Stows",
-      "tr": "Headhunters_DefendLocation_VE_Desc_001="
     },
     "cfp_bombingrun_E_desc_001": {
       "en": "We've been having escalating issues with the outlaws at [LOCATION] and can no longer stand by and watch as their aggressive actions hurt our community. \\n\\nWe are wary of launching a full scale assault, but believe that if their fuel stores are wiped out, it would deter them from further hostile actions. \\n\\nIf you're able, I'd appreciate you handling the destruction of the fuel personally. A ship capable of launching missiles would probably make the most sense, but I leave that up to you.\\n\\nThanks,\\n \\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
@@ -5491,10 +5407,6 @@
       "en": "Are you an experienced contractor looking to increase your income with some security work? Or maybe you’re new to the field and are looking for some hands-on experience? \\n\\nFoxwell Enforcement are looking for enthusiastic new contractors to help with local law enforcement. To see if you’re the right fit for us, we’d like for you to head over to <EM4>[LOCATION]<EM4> and support the security forces on site. Local gang members have been giving that spot problems. Help the local forces take care of these outlaws to qualify for more contract opportunities with Foxwell.\\n\\nContractors are employed on a strictly freelance basis. Foxwell expects contractors to supply their own weapons and armor and does not accept any responsibility for any injuries, damages, or deaths accumulated during the contract.\\n\\nGood luck,\\n\\nEugene Walton\\nFoxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_Mercenary_Intro_desc_001="
     },
-    "Eckhart_EscortShips_E_desc": {
-      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nA group of ships located at <EM4>[LOCATION]</EM4> are requesting an escort. If you accept, head to the location immediately and await instructions. The client claims that this escort is purely a precautionary measure, but that doesn’t mean you should drop your guard. Expect some hostile forces and deal with them appropriately.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
-      "tr": "Eckhart_EscortShips_E_desc="
-    },
     "EckhartSecurity_EliminateAll_DC_Desc_001": {
       "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Clear Location\\nAPPROVAL CODE = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nA client is sending frantic comms that one of their locations is under attack. We need a contractor who can hustle to <EM4>[LOCATION]</EM4> and clear the location of hostile actors. \\n\\nAccording to onsite personnel, the outlaws are currently holed up near the <EM4>[LOCATION]</EM4>. Approach with caution and be prepared to use lethal force if the outlaws resist being removed.\\n\\nPayment will be issued upon successful completion of contract.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
       "tr": "EckhartSecurity_EliminateAll_DC_Desc_001="
@@ -5514,10 +5426,6 @@
     "RedWind_HaulCargo_MultiToSingle_desc_01": {
       "en": "RED WIND LINEHAUL\\n'YOUR GOODS IN GOOD HANDS'\\n----------------------------\\n\\nJust got off a comm with a client. They got cargo (<EM4>32 SCU</EM4> or smaller) at a few different locations ready to be taken over to a freight elevator at <EM4>[DESTINATION]</EM4>.\\n\\nPICK UP LOCATIONS (ANY ORDER)  \\n- [LOCATION 1]\n- [LOCATION 2]\n- [LOCATION 3]  \\n\\nI'd recommend taking a few minutes to plan your route before taking off. Might save you a bit of fuel. And don't forget to pack a <EM4>handheld tractor beam</EM4> to bring along.",
       "tr": "RedWind_HaulCargo_MultiToSingle_desc_01="
-    },
-    "Eckhart_EscortShips_M_desc": {
-      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nOne of my clients needs an immediate escort through dangerous space. Rendezvous at <EM4>[LOCATION]</EM4> and they’ll meet you after they launch. Reports indicate increased outlaw activity in the area, so don’t let your guard down.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
-      "tr": "Eckhart_EscortShips_M_desc="
     },
     "cfp_maintenance_H_desc_001": {
       "en": "We need some help. The CFP facility at <EM4>[LOCATION]</EM4> suffered severe damage during a recent electrical storm and we're looking for anyone who can help with repairs.\\n\\nSurveying the site, you'll have to bring <EM4>six fuses</EM4>, a <EM4>salvaging tool</EM4>, and <EM4>enough RMC canisters to take care of eight or so pipes</EM4>. That should be enough to repair the damage and get the outpost back in operation.\\n\\nIf you need more information on maintenance work, see <EM4>“Cornerstone Developments' Guide to Maintenance”</EM4> entry in your mobiGlas Journal.\\n\\nDo you think you can help?\\n\\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
@@ -5738,10 +5646,6 @@
     "cfp_ChainElimAll_1C_HHAttack_M_desc_001": {
       "en": "We just received a frantic comm from [LOCATION] and are looking for any available combat specialists to help repel a Headhunter attack. There are still hostiles on site and there are reports of several casualties so we need this handled quickly.\\n\\nI will provide all relevant data upon acceptance. Thank you for your assistance.\\n\\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
       "tr": "cfp_ChainElimAll_1C_HHAttack_M_desc_001="
-    },
-    "Headhunters_DefendLocation_H_Desc_001": {
-      "en": "Got word that Headhunters ships heading to <EM4>[LOCATION]</EM4> are coming under attack. Scans have revealed enemy forces in the wider region intent on targeting our ops. \\n\\nThere’s enough of them that it’s gonna take more than one person to clear away all that trash. If you can grab your gear and a few friends, I could really use you out there.  \\n\\nThe specific attack areas and targets are evolving. Don’t worry about the details now. Just get there and I’ll let you know where you’re needed.  \\n\\nHandle this right and I’ll give the main contractor a bonus <EM4>7 Council Scrip</EM4>.\\n\\n- Stows",
-      "tr": "Headhunters_DefendLocation_H_Desc_001="
     },
     "headhunters_defendship_VLRT_PA_desc_001": {
       "en": "Guess some folks just can’t dogfight. Sent a young prospect out on patrol, and am now being barraged with comms about how they’re barely hanging on. Had them update me with the details about who they’re up against and I damn near fell outta my chair laughing.    \\n\\nIf this kid can’t handle a People’s Alliance ship, they sure ain’t ready for flight assignments. Appreciate it if you could save their hide anyway.\\n\\nIf you’re free, could you head over to <EM4>[LOCATION]</EM4> and show ‘em how it’s done?\\n\\n-Stows",
@@ -5983,10 +5887,6 @@
       "en": "Looking for any hitters available for a quick gig. Over at [LOCATION], they're getting hit by some geniuses led by [TARGET]. We've tussled against [TARGET] in the past so it's no surprise they haven't wised up. \\n\\nWe want you to head there and take them down. Kill whoever you like, but [TARGET] should be your focus.\\n\\nStows out.",
       "tr": "headhunters_EliminateSpecific_Generic_E_desc_001="
     },
-    "headhunters_sabotage_generators_multi_M_desc_001": {
-      "en": "Got a few scavs that have rooted themselves into [LOCATION]. We have our own plans there and need the place cleared out. \\n\\nThat's why I want you to ho and turn off their power. Let's see if that doesn't cause these rats to abandon the place for good.\\n\\n-Stows",
-      "tr": "headhunters_sabotage_generators_multi_M_desc_001="
-    },
     "Covalex_RecoverCargo_Hard_Description": {
       "en": "Hi, it's El.\\n\\nNeed a hauler for a job ASAP. One of our contractors had a \"personal emergency\" and had to ditch their ship and it seems like they're not coming back. Not ideal, really.\\n\\nGood news is the cargo is still intact, at least according to the tracker. It'd be a huge win for me if you could finish the job by grabbing the cargo at <EM4>[LOCATION]</EM4> and bringing it to the freight elevator at <EM4>[DESTINATION]</EM4>.\\n\\nSeems like this was a pretty big one, you'll need a ship that can transport <EM4>[MAX_SCU] cargo containers</EM4> and a <EM4>heavy-duty tractor beam</EM4> to move it all. Really appreciate your help.\\n\\nThanks in advance for ensuring prompt service,\\n\\nElla Tieno \\nJr. Logistics Coordinator \\nCovalex Shipping   \\n'Anything you need, anywhere you need it.' \\n\\nCovalex Shipping is a limited liability corporation. To encourage timely deliveries and prevent fraud on cargo hauls, Covalex Shipping will set a delivery time limit and upon expiration, any undelivered cargo will be considered stolen and treated as such. Total payment will be prorated according to the percentage of cargo successfully delivered.",
       "tr": "Covalex_RecoverCargo_Hard_Description="
@@ -6214,10 +6114,6 @@
     "EckhartSecurity_RecoverCargo_VeryEasy_Description": {
       "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Recover Cargo\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nOne of my clients was in the process of transporting some cargo when they came under fire from a group of outlaws. We haven't been able to contact the crew onboard, but trackers indicate the cargo remains intact.\\n\\nWe need a contractor to head to <EM4>[LOCATION]</EM4>, recover the cargo, and deliver it to the freight elevator located at <EM4>[DESTINATION]</EM4>. A ship that can store <EM4>[MAX_SCU] cargo containers</EM4> and a <EM4>heavy-duty tractor beam</EM4> are essential for this. Presently, we're not detecting any hostiles, but that could change by the time you've arrived.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
       "tr": "EckhartSecurity_RecoverCargo_VeryEasy_Description="
-    },
-    "Eckhart_EscortShips_VE_desc": {
-      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nA client has requested a contractor with immediate availability to provide extra support to a number of ships leaving an asteroid base located at <EM4>[LOCATION]</EM4>). Once you’ve accepted, rendezvous there and await further instructions. In this instance, your job is to provide support for their safe passage. Hostiles may be present, but they shouldn’t be too challenging to deal with.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
-      "tr": "Eckhart_EscortShips_VE_desc="
     },
     "Shubin_Industrial_HandMining_Pyro_H_PlanetarySystem_Desc_001": {
       "en": "POSTING: Purchase Order\\nLOCATION: <EM4>[SYSTEM] </EM4>\\n\\nTERMS*: \\nShubin Interstellar is currently looking to fulfil another purchase order for a variety of materials. We appreciate your help in this matter.\\n\\n[LOCATION] \\n\\nReminder, since this is a purchase order and not a mining contract, you are expected to provide your own equipment, such as a <EM4>[MULTITOOL]</EM4>.\\n\\nOnce you’re ready to sell us the required materials, deposit them in the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\n*By accepting this contract you are assuming any and all risks associated with the work outlined herein and in no way can Shubin Interstellar be held accountable for any damages accrued during the duration of the contract.",
@@ -6715,10 +6611,6 @@
       "en": "Several unknown ships have been spotted in areas frequented by haulers delivering goods for our client. They’re worried these ships are monitoring their haulers in preparation for an ambush, so they’ve hired us to patrol the area. \\n\\nStart by going to the <EM4>location marker</EM4> on your HUD and scan it to ensure it’s clear. After that, we’ll send you to some other areas to scan for potential threats. We recommend that you bring a <EM4>wingman</EM4> and plenty of supplies to be ready to handle whatever might come your way.     \\n\\nAlso know that successfully completing this contract will earn the main contractor a bonus payment of <EM4>14 MG Scrip.</EM4>\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_SecurityPatrol_H_Desc_001="
     },
-    "Foxwell_DefendLocation_H_Desc_001": {
-      "en": "The folks at <EM4>[LOCATION]</EM4> are under attack and need our support. Their ships in the wider area are being targeted and there’s a growing concern that this is only a precursor to something bigger.  \\n\\nThe situation is evolving, but I’m being fed constant updates on what’s going on and will keep you informed as the contract progresses. \\n\\nAre you available to come to their aid? Would be smart to recruit some friends to help. These are important clients and we can’t afford to fail them. The main contractor will earn a bonus payment of <EM4>7 MG Scrip</EM4> if you get the job done.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-      "tr": "Foxwell_DefendLocation_H_Desc_001="
-    },
     "Foxwell_ShipAmbush_H_desc_001": {
       "en": "Recently, a <EM4>[TARGET]</EM4> baited Foxwell forces with a bogus rescue beacon. By the time our forces realized what was happening, a squad of ships unleashed a devastating attack and only one Foxwell contractor survived. Their scan logs identified the bait ship, and we’ve had scouts monitoring them ever since.\\n\\nOur surveillance has revealed the squad has a regular flight pattern that we think we can exploit. There’s a sizable emission cloud at <EM4>[LOCATION]</EM4> that makes it an ideal spot to post up. Think you have what it takes to handle this for us? \\n\\nIt’ll be you against the <EM4>[TARGET]</EM4>, other large craft, and a sizable escort. Wish I could be more specific than that but this crew regularly rotates ships in and out of the squad. Would be smart to bring some support, so you don’t get overwhelmed by their numbers.   \\n\\nComplete the job and we'll give the main contractor a bonus payment of <EM4>8 MG Scrip</EM4>.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_ShipAmbush_H_desc_001="
@@ -6726,10 +6618,6 @@
     "Foxwell_SecurityPatrol_M_Desc_001": {
       "en": "A client is concerned about activity near some of their interests. We’ve been contracted to patrol the area and run scans at several locations. Interested? If so, head to the <EM4>location marker</EM4> on your HUD to start the patrol.\\n\\nThe client wasn’t specific about the threats, but they don’t think everything’s on the level out there. Hopefully we’ll be able to bring them some peace of mind.\\n\\nAdditionally, the client arranged for us to offer a bonus payment of <EM4>8 MG Scrip</EM4> to the main contractor.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_SecurityPatrol_M_Desc_001="
-    },
-    "Foxwell_DefendLocation_M_Desc_001": {
-      "en": "We’ve got clients reporting outlaw attacks on ships around <EM4>[LOCATION]</EM4>. They got locked down tight and anybody heading in or out is a target. Any attempts to solve the issue have just been met with more outlaw reinforcements appearing. \\n\\nThe client is desperate for a solution, so we’re hiring a contractor to go and restore peace in the area. If any other issues flare up once you're there, I’ll comm you directions on how to help.  \\n\\nReally need someone on this fast. So to sweeten the pot, the main contractor will also get a bonus payment of <EM4>5 MG Scrip</EM4>.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-      "tr": "Foxwell_DefendLocation_M_Desc_001="
     },
     "Foxwell_ShipAmbush_M_desc_001": {
       "en": "Foxwell has been tracking a <EM4>[TARGET]</EM4> used by outlaws and discovered a pattern to its movements. The ship should be passing by <EM4>[LOCATION]</EM4> soon.\\n\\nLooking for a contractor willing to hustle there, hide in the emission cloud, and then spring the trap when the time is right. There’s usually escort ships with the <EM4>[TARGET]</EM4>. Careful not to jump the gun and blow your cover. The element of surprise is crucial from what I’ve read.\\n\\nPull this off and we'll give the main contractor a bonus payment of <EM4>5 MG Scrip</EM4>.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
@@ -6963,10 +6851,6 @@
       "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Defend Location\\nAPPROVAL CODE = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nWe’ve gotten word that outlaws have their sights set on attacking <EM4>[LOCATION]</EM4>. Our client is concerned the attack is imminent and requested that security be deployed to the site immediately. If you’re interested and available, gather all the supplies and support you may need and head to the location pronto.  \\n\\nPayment will be issued upon successful completion of contract.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
       "tr": "EckhartSecurity_Defend_M_Desc_001="
     },
-    "Headhunters_DefendLocation_E_Desc_001": {
-      "en": "Some idiots with a deathwish are attacking our ships around <EM4>[LOCATION]</EM4>. Can’t let ‘em do that without paying the price. Want to do the honors?\\n\\nIf so, head out and get after ‘em. The crew there is tracking the attacker’s movements and I’ll pass along situational updates as they come in. \\n\\nAlso, I’ll sweeten the pot by giving the main contractor a bonus of <EM4>3 Council Scrip</EM4> just to show my appreciation. \\n\\nStows out.",
-      "tr": "Headhunters_DefendLocation_E_Desc_001="
-    },
     "Intersec_DefendShip_Desc_Hard_001": {
       "en": "MISSION SPECS\\n\\nArea of Operation: Nyx System \\nHostile Forces: Outlaws\\nEquipment Specs: Combat-rated Ships\\nBriefing: One of our pilots is under attack at <EM4>[LOCATION]</EM4> and is in need of assistance.\\n\\nThis operative is carrying key information regarding a coordinated attack on key UEE infrastructure and it is vital that they are able to deliver it to us. You and any <EM4>dependable pilots you can recruit</EM4> are charged with protecting them from the outlaws in pursuit long enough for them to QT away.\\n\\nRespectfully,   \\n\\nDeacon Tobin \\nOperations Manager \\nInterSec Defense Solutions  \\n\\nThis communication consists of confidential information solely intended for the recipient. Please disregard if received in error and notify the sender. All operations are conducted at the contractor’s own personal risk and must adhere to UEE and system law where applicable.",
       "tr": "Intersec_DefendShip_Desc_Hard_001="
@@ -6978,10 +6862,6 @@
     "cfp_EliminateSpecific_Generic_E_desc_001": {
       "en": "Reports indicate that [LOCATION] has come under attack from a group of armed individuals led by a notorious outlaw named [TARGET]. There have been multiple reported deaths and injuries, so Citizens for Prosperity has been looking for qualified combat operatives to provide some support. \\n\\nThough we don't advocate conflict resolution through violence, we believe that the group will disperse if [TARGET] is not there to lead them.\\n\\nHead over as soon as you can. Lives are on the line.\\n\\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
       "tr": "cfp_EliminateSpecific_Generic_E_desc_001="
-    },
-    "Eckhart_EscortShips_VH_desc": {
-      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nI’m in need of a highly competent pilot who can gather a crew of equally capable pilots for an escort mission. The mining base at <EM4>[LOCATION]</EM4> is currently under attack from a group of outlaws and the crew there is unable to leave without assistance. Our scouts have reported that the attackers are armed with exceptional weaponry and ships.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
-      "tr": "Eckhart_EscortShips_VH_desc="
     },
     "cfp_defendship_LRT_SB_Desc_001": {
       "en": "Need a pilot who can hold their own in a dogfight. A Citizens for Prosperity scout ship ran into a problem with the Shattered Blade near <EM4>[LOCATION]</EM4>. Must be an area of special interest for them. They launched an attack when our ship got close and don’t seem content simply driving them off. Looks like they’re out for blood.  \\n\\nAny chance you could lend a hand before we lose that ship?\\n\\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
@@ -7143,10 +7023,6 @@
       "en": "Looking for a contractor with the right skills and ship for an important mission. Outlaws ambushed a Hull C carrying a <EM4>[CARGOGRADETOKEN]</EM4> load of cargo and took it to <EM4>[LOCATION]</EM4>. We’ve been hired to get it all back.  \\n\\nThe cargo is being stored somewhere at a defunct Hathor facility. The place is big and crawling with outlaws. Need someone to retrieve the goods from the freight elevator there and deliver it all back to the <EM4>freight elevator at [DESTINATION]</EM4>. Don’t think this will be a walk in the park. Bring lots of ammo and a ship that can handle <EM4>32 SCU cargo containers</EM4>. \\n\\nIt also wouldn't hurt to bring a <EM4>handheld tractor beam</EM4> with you.   \\n\\nEugene Walton\\nFoxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_HaulCargo_AToB_OLP_desc_01="
     },
-    "Foxwell_DefendLocation_VH_Desc_001": {
-      "en": "Ship support is needed at <EM4>[LOCATION]</EM4> immediately. Our client’s interests in the area are under fierce attack by outlaw forces. Looking for someone who can grab their gear, a few support ships they can trust, and deploy before it’s too late. Once you arrive, I’ll send any sitrep updates your way.  \\n\\nDon’t mess this up. These clients are paying for and expecting top tier protection. If anything goes wrong, we could lose this contract. That’s why we’ll give the main contractor a bonus payment of <EM4>8 MG Scrip</EM4> if all goes down without a hitch.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-      "tr": "Foxwell_DefendLocation_VH_Desc_001="
-    },
     "Foxwell_SecurityPatrol_S_Desc_001": {
       "en": "Need a battle-hardened pilot for an important patrol. A prominent client is fed up with outlaws targeting their ships and satellites. We’ve been hired to scan the areas in question and deal with any hostile forces. The patrol begins at the <EM4>location marker</EM4> on your HUD before moving to a number of other locations we’ll expect you to clear.\\n\\nNot sure what you’ll run into out there, but based on intel shared by the client, they’re frequently seeing fighter groups of five to seven ships roaming the region. Some even have larger ships leading the charge. That means you better be ready for a serious fight. If you can, try to recruit at least <EM4>three friends</EM4> to the cause. Even a seasoned pilot will need all the help they can get against this crew.   \\n\\nSince this is going to be a tough one, the main contractor will get a bonus payment of <EM4>24 MG Scrip</EM4> at the end of the patrol.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_SecurityPatrol_S_Desc_001="
@@ -7154,10 +7030,6 @@
     "foxwell_DefendShip_H_desc_001": {
       "en": "An emergency contract just came in about a fight near [LOCATION]. Apparently a group of ships were ambushed by outlaws led by [TARGET], who's been wanted on multiple planets for murder and ship theft. Foxwell's looking for top tier combat pilots to go and protect the clients against them.\\n\\nThis one's been flagged as a red level contract so it's really dangerous. If you have people you could bring, you probably should. If you do, you should also let them know about Foxwell's hiring policies. \\n\\nEugene Walton\\nFoxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "foxwell_DefendShip_H_desc_001="
-    },
-    "Foxwell_DefendLocation_S_Desc_001": {
-      "en": "Looking for a consummate professional to handle a high-stakes job. We’ve got VIP clients at <EM4>[LOCATION]</EM4> who are facing extremely aggressive and motivated outlaws targeting ships around their location. Exact details on the attack are still rolling in, but it appears to be a wide ranging, multi-pronged operation. \\n\\nIf you’re available, I highly recommend that you bring additional combat support ships, plenty of supplies, and your A-game. Get this right, and we’ll reward the main contractor with a bonus payment of <EM4>9 MG Scrip</EM4>.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-      "tr": "Foxwell_DefendLocation_S_Desc_001="
     },
     "Foxwell_ShipAmbush_S_desc_001": {
       "en": "We’ve received a handful of comms about recent attacks undertaken by an <EM4>[TARGET]</EM4> and its escort ships. After opening a file, we started tracking the ship’s movements and noticed that it frequently passes an emission cloud near <EM4>[LOCATION]</EM4>. We want to use that to our advantage to launch a surprise attack. \\n\\nOnce on site, you should hide in the emission cloud to cloak your signature enough to allow you to make the first strike. Unfortunately, Foxwell can’t provide additional reinforcements for this operation, so you’ll be responsible for bringing any support forces. You might need the help too. The crew of the [TARGET] is aggressive and battle hardened.        \\n\\nYou get this taken care of for us and there's a bonus payment of <EM4>16 MG Scrip</EM4> in it for the main contractor.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
@@ -7202,10 +7074,6 @@
     "RedWind_RecoverCargo_Medium_Description": {
       "en": "RED WIND LINEHAUL\\n'YOUR GOODS IN GOOD HANDS'\\n----------------------------\\n\\nA Red Wind hauler has been ambushed by some outlaws and now our clients’ cargo is sitting still whilst they prepare to steal it. We need a pilot with a <EM4>heavy-duty tractor beam</EM4> and a combat ready ship to head to the location below and recover the cargo before it’s gone for good.\\n\\nRECOVERY LOCATION\\n     · <EM4>[LOCATION]</EM4>\\n\\nDROP OFF LOCATION\\n     · Freight elevator at <EM4>[DESTINATION]</EM4>\\n\\nThe pilot reported multiple hostiles so make sure you take this seriously. \\n\\nEVERY OPPORTUNITY COUNTS – Make the most of what’s given to you, show us that you can handle more work.",
       "tr": "RedWind_RecoverCargo_Medium_Description="
-    },
-    "cfp_bombingrun_sabotage_generators_desc_001": {
-      "en": "There is a group of outlaws at [LOCATION] that have become increasingly brazen in their attacks on Citizens for Prosperity assets in the system. \\n\\nTo minimize loss of life, we want to first try convincing them to move on to somewhere else by disabling their generators and destroying their fuel reserves. \\n\\nHopefully, that should be enough to convince them to move on to greener pastures.\\n\\nThanks,\\n \\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
-      "tr": "cfp_bombingrun_sabotage_generators_desc_001="
     },
     "Highpoint_KillAnimal_OneType_desc": {
       "en": "We’ve been monitoring a situation at <EM4>[LOCATION]</EM4> regarding an uptick in the <EM4>[CREATURE]</EM4> population over the past few months. Our models indicate that if this continues many of the native plants and animals will be adversely affected. It’s imperative that the <EM4>[CREATURE]</EM4> population is reduced before that happens.     \\n\\nIf you can help, please refer to <EM4>\"The Guide to Stanton Wildlife\"</EM4> in your Journal for more specifics on the targeted creature.\\n\\nBest,\\n\\nWanda Werkheiser\\nContract Manager\\nHighpoint Wilderness Specialists",
@@ -7266,10 +7134,6 @@
     "cfp_defendship_multi_VHRT_desc_001": {
       "en": "A Citizens for Prosperity convoy on a resupply run dropped a distress beacon near <EM4>[LOCATION]</EM4>. They’re not answering any comms, so I assume the situation is serious. That convoy has some skilled pilots, so if they’re not responding then they definitely need the help.\\n\\nWe’ll compensate you to support that convoy.  \\n\\nLima Endicott\\nLead Dispatcher\\nCitizens for Prosperity",
       "tr": "cfp_defendship_multi_VHRT_desc_001="
-    },
-    "Headhunters_DefendLocation_S_Desc_001": {
-      "en": "Our crew at <EM4>[LOCATION]</EM4> needs help. Enemy ships are swarming the area and attacking anything and everything they can find. That’d be bad enough as is, but this site has some absolutely crucial gear and personnel that we can’t have destroyed or compromised. \\n\\nConsidering the size and scale of the attack, you’re gonna need a fully supplied ship and some reliable wingmen. Gather your crew, fly out to the site, and I’ll send you specifics on where you’re needed most.\\n\\nTo prove just how serious we are about getting this done right, the main contractor will earn a bonus <EM4>9 Council Scrip</EM4> for making sure absolutely nothing goes wrong.\\n\\n- Stow",
-      "tr": "Headhunters_DefendLocation_S_Desc_001="
     },
     "Intersec_BoardShip_ShatteredBlade_Desc_001": {
       "en": "MISSION SPECS\\n\\nArea of Operation: Nyx System \\nHostile Forces: Shattered Blade\\nEquipment Specs: Combat Ready\\nBriefing: \\n\\nUrgent assistance is required for a ship at <EM4>[LOCATION]</EM4>. Intercepted comms indicate it has been boarded by Shattered Blade intent on hijacking the recovered Vanduul cryopods in the ship's hold.\\n\\nProceed to location and take back the vessel. Lethal force has been authorized against all Shattered Blade operatives. The captured crew is counting on you.\\n\\nRespectfully,   \\n\\nDeacon Tobin \\nOperations Manager \\nInterSec Defense Solutions  \\n\\nThis communication consists of confidential information solely intended for the recipient. Please disregard if received in error and notify the sender. All operations are conducted at the contractor’s own personal risk and must adhere to UEE and system law where applicable.",
@@ -7603,10 +7467,6 @@
       "en": "Our friends at <EM4>[LOCATION]</EM4> have been compromised. A new gang in the area  are threatening them by targeting their <EM4>[OBJECTS]</EM4>.  \\n\\nIf those get destroyed its going to be seriously bad for business, so I want you over there pronto on protection duty.  \\n \\nIf you need any extra motivation, I’m adding <EM4>4 Council Scrip</EM4> for the main contractor.\\n\\n- Stows",
       "tr": "Headhunters_DefendDestructibleEntites_M_Desc_001="
     },
-    "Headhunters_DefendLocation_M_Desc_001": {
-      "en": "Our airspace around <EM4>[LOCATION]</EM4> has been compromised. Enemy ships are threatening the base and any of our ships in the area. Gotta put a stop to this immediately, so get your shit in order and get over there. Just get going and I’ll update you with any relevant info on where you’re needed. \\n \\nIf you need any extra motivation, I’m adding a bonus <EM4>5 Council Scrip</EM4> for the main contractor.\\n\\n- Stows",
-      "tr": "Headhunters_DefendLocation_M_Desc_001="
-    },
     "EckhartSecurity_Defend_E_Desc_001": {
       "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Defend Location\\nAPPROVAL CODE = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nA client has intercepted comms between gang members and discovered that they’re planning an attack on <EM4>[LOCATION]</EM4>. Now they need our help to ensure the attack isn’t successful.   \\n\\nLooking for a contractor who can defend the location from this offensive. Don’t have any specifics on the outlaws, but doubt they’re that skilled if our client cracked their comms so easily. \\n\\nPayment will be issued upon successful completion of contract.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
       "tr": "EckhartSecurity_Defend_E_Desc_001="
@@ -7702,10 +7562,6 @@
     "Headhunters_EliminateAll_PAF_H_desc_001": {
       "en": "Word’s gotten out that we’re expanding into Stanton and a local crew has hit a few of our safe houses. We managed to track the bastards back to some old Hathor mining site. \\n\\nYou up for showing them how the Headhunters handle things? If so, head over to <EM4>[LOCATION]</EM4> and show them that we mean business. \\n\\n \\n- Stows",
       "tr": "Headhunters_EliminateAll_PAF_H_desc_001="
-    },
-    "headhunters_sabotage_generators_VE_desc_001": {
-      "en": "This is a fairly straightforward job. We got some assholes at [LOCATION] who have been thinking they're better than they are. Go and shut off their power to remind them that Headhunters are in charge.\\n\\n-Stows out",
-      "tr": "headhunters_sabotage_generators_VE_desc_001="
     },
     "Headhunters_SabotageRelays_CFP_001_Desc": {
       "en": "CFP think they’re safe over at <EM4>[LOCATION]</EM4> but we got big plans for them. You’re gonna pave the way for us by heading there and shutting down their comm towers.\\n\\nThere should be a <EM4>control terminal at the top</EM4> that you can use to shut the tower down. You get that sorted and they won’t be able to call for backup. Then we can show those skags who this system belongs to.\\n\\nMost outposts use the same system, so this’ll come in handy next time you want to make sure reinforcements don’t mess with you.\\n\\nStows out.",
@@ -7902,10 +7758,6 @@
     "Hockrow_RecoverSingle_M_Desc_001": {
       "en": "Hockrow Agency \\nCase File #ZCB45190\\nLead Investigator: Arken Mallor\\n\\nCase Summary: \\nHockrow-led intelligence gathering has located a stolen high-value item in amongst the inventory of a long-established dealer in illicit goods. The client for whom we are operating has authorized the engagement of an experienced contractor to recover the item.\\n\\nContract Investigator Actions:\\nThe <EM4>[ITEM]</EM4> is confirmed to be at <EM4>[LOCATION]</EM4>. Recover the item and deliver it to <EM4>[DESTINATION]</EM4>.\\n\\nAdditional Notes:\\nThe perpetrators have a history of trading stolen goods and evidence points towards them being willing to offer a robust and hostile resistance. Go prepared and do not allow yourself to be taken by surprise.",
       "tr": "Hockrow_RecoverSingle_M_Desc_001="
-    },
-    "Headhunters_DefendLocation_VH_Desc_001": {
-      "en": "Looking for someone who can not only dogfight but recruit others to the Headhunters cause. Our operations center at <EM4>[LOCATION]</EM4>, along with any ships going to and from it, are being targeted by hostile forces. We need support there pronto. \\n\\nNot gonna lie, but there’s lots of heat around there. That’s why you’ll need to be fully supplied and find some trustworthy friends to fly at your wing. When you get your crew together, head out there and I’ll update you if there’s any flare ups in the area that need your attention.\\n\\nThis op needs to go off without a hitch, so I’m offering the main contractor a bonus <EM4>8 Council Scrip</EM4> for a job well done. \\n\\nStows out.",
-      "tr": "Headhunters_DefendLocation_VH_Desc_001="
     },
     "eckhart_defendship_MRT_desc_001": {
       "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Defend Ship\\nAPPROVAL CODE = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nA high-profile client decided to tour Nyx system but got jumped by hostile ships around <EM4>[LOCATION]</EM4>. \\n\\nSounds like they’re overwhelmed. Any chance you could head to their location and provide support? \\n\\nPayment will be issued upon successful completion of contract.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
@@ -8111,9 +7963,9 @@
       "en": "This gun is very big and very loud. Wikelo love it. Made it extra bright so that everyone can see how special this gun is. I think you will like this so bring me trade.",
       "tr": "TheCollector_Recipes_Desc_aparGatlingGun="
     },
-    "Eckhart_EscortShips_S_desc": {
-      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nThis contract should only be considered by the most capable of pilots. A highly valued client is currently under attack at <EM4>[LOCATION]</EM4> and requires immediate extraction. They’re sitting in the hangar ready to leave, but are unable to move until the hostile ships in the area have been neutralized. \\n\\nI don’t see the outlaws stopping any time soon and our client’s reporting they’re packing high-grade weaponry on their ships. This will be a test of your skill as much as your endurance. Assemble whoever you need and head there immediately to assist them.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
-      "tr": "Eckhart_EscortShips_S_desc="
+    "Hockrow_RecoverItem_Teachs_Desc_001": {
+      "en": "Hockrow Agency \\nCase File #RO4E57ES\\nLead Investigator: Arken Mallor\\n\\nCase Summary: \\nThe lead mechanic at Teach's Ship Shop, brother-to-the-owner Clarence Cleever, had to let a mechanic go a few weeks back, and the disgruntled ex-employee made off with his <EM4>personalized set of tools</EM4>. He's had them for decades and is very eager to see their return. That's why he has offered an extra incentive to speed their recovery - a <EM4>MISC PELICAN</EM4>. It's seems the original buyer was a no-show so their loss has become your gain.\\n\\nContract Investigator Actions:\\nRoute to <EM4>[LOCATION]</EM4>, recover the <EM4>missing tool set</EM4> and return them to <EM4>a delivery locker at Teach's Ship Shop</EM4>.\\n\\nAdditional Notes:\\nIt's unclear what hostilities you might encounter while investigating, so I leave it to you to ensure your own safety.",
+      "tr": "Hockrow_RecoverItem_Teachs_Desc_001="
     },
     "Foxwell_EliminateSpecific_desc_001": {
       "en": "Looking to execute a bounty on <EM4>[TARGET]</EM4>. We’ve learned that they’re currently hiding out with some confederates at <EM4>[LOCATION]</EM4>. \\n\\nI’d be prepared to deal with the lowlifes hanging around <EM4>[TARGET]</EM4>, but our only real concern is that you land the target. \\n    \\n\\nEugene Walton\\nFoxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
@@ -8198,10 +8050,6 @@
     "Foxwell_X2_ShipDefend_Desc": {
       "en": "A distress beacon came in from <EM4>[LOCATION]</EM4> about a ship under attack from XenoThreat. The pilot reports that their shields are failing and they can't outrun the attackers.\\n\\nThe ship's a <EM4>[SHIP]</EM4>, but the pilot's Human, which  according to XenoThreat's twisted way of thinking, makes them a traitor to Humanity and a target for their hate.\\n\\nWe're looking for operators to head out there and do some good.\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_X2_ShipDefend_Desc,P="
-    },
-    "UWC_Refuelling_BespokeCapital_Desc": {
-      "en": "DD here - I've got something special for you,\\n\\nI just received a ping from <EM4>[LOCATION]</EM4>. A strike force led by a [SHIP] just dropped into the system and are looking for a fast refuel before heading back out. \\n\\nThey  need [FUELTYPE] asap and will pay [REFUELREQUEST] for it. As a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI won't lie - I'm more than a little jealous. Getting up close and personal to a ship that big? Should be one to tell the grandkids about.\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
-      "tr": "UWC_Refuelling_BespokeCapital_Desc="
     },
     "UWC_Refueling_multiple_med_desc_001": {
       "en": "Hey again,\\n\\nI've got a beacon at <EM4>[LOCATION]</EM4> and this one's a bit more complicated than usual. Got small convoy of ships requesting [FUELTYPE]. Impressive coordination and lack of planning to all need refueling at the same time. \\n\\nThe client will pay you at the rate of [REFUELREQUEST], and as a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nHopefully since the area they're in is pretty safe, there shouldn't be too much trouble lurking, but these days you never know. Wouldn't hurt to get them back flying again as quick as you're able.\\n\\nHappy trails,\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
@@ -8294,10 +8142,6 @@
     "Covalex_Delivery_Stanton_VeryHard_Desc_001": {
       "en": "Hiya,\\n\\nCovalex requires a safe pair of hands to pick up some packages and get them where they need to go.\\n\\nDesignating this a long distance delivery so stock up on fuel and supplies. And definitely make sure you bring a <EM4>handheld tractor beam</EM4>.\\n\\nAs for what ship to bring, you'll also need something that can move <EM4>[MAX_SCU] cargo containers</EM4>.\\n\\nThanks in advance for ensuring prompt service,\\n\\nElla Tieno\\nJr. Logistics Coordinator\\nCovalex Shipping\\n'Anything you need, anywhere you need it.'\\n\\nCovalex Shipping is a limited liability corporation. To encourage timely deliveries and prevent fraud on cargo hauls, Covalex Shipping will set a delivery time limit and upon expiration, any undelivered cargo will be considered stolen and treated as such. Total payment will be prorated according to the percentage of cargo successfully delivered.",
       "tr": "Covalex_Delivery_Stanton_VeryHard_Desc_001="
-    },
-    "Eckhart_EscortShips_H_desc": {
-      "en": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nIn need of a contractor who can report in now. A client has found themselves in hot water over at <EM4>[LOCATION]</EM4> and a protection detail to get away from an asteroid base. They’ve reported multiple, well-armed hostile ships meaning you’ll need a crew of your own to deal with them. Based on the client’s account, these attackers seem highly motivated so they will likely not back down easily.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
-      "tr": "Eckhart_EscortShips_H_desc="
     },
     "RAIN_collectresources_multiple_OLP_desc_01": {
       "en": "To all available contractors,\\n\\nRayari scientists are hard at work trying to solve the issues with failing regen tech. Currently, their efforts are hindered by a lack of three resources essential for their experiments: <EM4>saldynium, jaclium, and carinite</EM4>.  \\n\\nIn particular, our scientists at <EM4>[DESTINATION]</EM4> have had to put their work on hold after running out of those resources. With a restock from our normal provider not possible for months owing to short supply, we’ll pay a premium to anyone who can assist with restocking the materials.\\n\\nThough we haven’t been able to do thorough scans, there’s a strong belief among our teams that Hathor’s defunct Orbital Laser Platforms were built above areas with a high concentration of these resources. Reactivating these OLP could be your best hope of acquiring what we need.\\n\\nTogether we can make the universe better for all.\\n\\nNarina Lerrem\\nSenior Manager\\nClinical Research Outsourcing",
@@ -8447,10 +8291,6 @@
       "en": "There's a small group of criminals that have been marking their territory, striking out any freighters that get close enough. They got a little too greedy though, because now someone's paying us to go deal with them.\\n\\nOnce you and whoever you're bringing are ready, go to [LOCATION] and engage with these criminals. Since they like to fly in separate packs, be sure you wait around to clear every last one of them out.\\n \\nGood luck,\\n\\nEugene Walton\\nFoxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_ShipWaveAttack_ClearHostiles_Desc_VE_001="
     },
-    "Foxwell_DefendLocation_E_Desc_001": {
-      "en": "Ships coming and going from <EM4>[LOCATION]</EM4> are being targeted by hostile forces. The folks there have hired us to deal with this problem immediately.\\n\\nNeed someone to get there pronto and start fighting off these ships. The situation appears to be constantly evolving, so I’ll keep you updated on where you’re needed most. \\n\\nFor the hustle and effort, we’ll also be paying a bonus of <EM4>3 MG Scrip</EM4> to the main contractor for dealing with this.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-      "tr": "Foxwell_DefendLocation_E_Desc_001="
-    },
     "Foxwell_bombingrun_VE_desc_001": {
       "en": "A bunch of outlaws have been harassing our client and recently things have taken a turn for the worse. They've taken over their property and we've exhausted all other options.\\n\\nWe need a decent pilot to head to <EM4>[LOCATION]</EM4> and take out their fuel tanks. If you can cut off their supplies, you can pave the way for the client to take back their property.\\n\\nThis shouldn't be a tough one. You might run into a ship or two and maybe a few turrets, but you've been authorized to use lethal force. All we need for you to do is get in there, get the fuel tanks, and get out.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "Foxwell_bombingrun_VE_desc_001,P="
@@ -8474,10 +8314,6 @@
     "foxwell_DefendShip_E_desc_001": {
       "en": "Foxwell is looking for an available combat pilot to provide immediate assistance to a [SHIP] under attack over by [LOCATION]. We have not identified the perpetrators in the attack, but have been assured it is a small force.\\n\\nPlease dispatch quickly and clear out all hostiles. We need the client to make it through this as they haven't paid us yet.\\n\\nGood luck,\\n\\nEugene Walton\\nFoxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
       "tr": "foxwell_DefendShip_E_desc_001="
-    },
-    "Foxwell_DefendLocation_VE_Desc_001": {
-      "en": "Outlaw ships are harassing anyone attempting to land or leave our client’s operations at <EM4>[LOCATION]</EM4>. Need someone to fly there to defend the site and protect our client’s ships before the situation gets out of control. Get there, get after those aggressors, and I'll keep you updated on the situation. \\n\\nHelp take care of this and we'll pass along a bonus payment of <EM4>2 MG Scrip</EM4> to the main contractor.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-      "tr": "Foxwell_DefendLocation_VE_Desc_001="
     },
     "Foxwell_ShipAmbush_E_desc_001": {
       "en": "An outlaw who’s been on the run finally returned to the system. Seems like they hoped that disappearing for a bit would make us forget about them. They’re not even trying to hide their identity or vary their routine which means we know exactly where they’re going to be.\\n\\nLatest intel indicates that they’re flying a <EM4>[TARGET]</EM4> and will be passing by <EM4>[LOCATION]</EM4> soon. I’ve already scoped out an emission cloud that’s a perfect place for you to find cover, power down your ship, and wait. Only real variable is if they’ll be alone or not. We’ve heard they sometimes roll with friends that all fly single-seaters. Landing that first surprise strike will be important as this crew is battle-tested, but we’ll have reinforcements at the ready to provide support if you need them.\\n\\nGet this done and we'll give the main contractor a bonus payment of <EM4>3 MG Scrip</EM4>.\\n\\nGood luck,\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
@@ -11707,10 +11543,6 @@
       "en": "Esperia Stinger",
       "tr": "vehicle_NameESPR_Stinger="
     },
-    "vehicle_NameMisc_Fury": {
-      "en": "Mirai Fury",
-      "tr": "vehicle_NameMisc_Fury="
-    },
     "vehicle_NameDRAK_Cutlass_Red": {
       "en": "Drake Cutlass Red",
       "tr": "vehicle_NameDRAK_Cutlass_Red="
@@ -11719,6 +11551,10 @@
       "en": "CHCO Auris PDC Monitor",
       "tr": "vehicle_Nameprobe_comms_1_a="
     },
+    "vehicle_NameMisc_Fury": {
+      "en": "Mirai Fury",
+      "tr": "vehicle_NameMisc_Fury="
+    },
     "vehicle_NameANVL_Hornet_F7A": {
       "en": "Anvil F7A Hornet Mk I",
       "tr": "vehicle_NameANVL_Hornet_F7A="
@@ -11726,6 +11562,10 @@
     "vehicle_NameVNCL_Stinger": {
       "en": "Vanduul Stinger",
       "tr": "vehicle_NameVNCL_Stinger="
+    },
+    "vehicle_NameVNCL_Mauler": {
+      "en": "Vanduul Mauler Destroyer",
+      "tr": "vehicle_NameVNCL_Mauler="
     },
     "_noloc_ship_@vehicle_NameVNCL_King_Hunter": {
       "en": "@vehicle_NameVNCL_King_Hunter",
@@ -11766,6 +11606,10 @@
     "vehicle_NameANVL_Lightning_F8C_PYAM_Exec": {
       "en": "F8C Lightning PYAM Exec",
       "tr": "vehicle_NameANVL_Lightning_F8C_PYAM_Exec="
+    },
+    "vehicle_NameORIG_M80_Collector_Stealth": {
+      "en": "Origin M80 Wikelo Sneak Special",
+      "tr": "vehicle_NameORIG_M80_Collector_Stealth="
     },
     "vehicle_NameRSI_Meteor": {
       "en": "RSI Meteor",
@@ -11827,13 +11671,13 @@
       "en": "Hornet F7A Mk II PYAM Exec",
       "tr": "vehicle_NameANVL_Hornet_F7A_Mk2_PYAM_Exec="
     },
+    "vehicle_NameRSI_Polaris_Collector_Military": {
+      "en": "RSI Polaris Wikelo Special",
+      "tr": "vehicle_NameRSI_Polaris_Collector_Military="
+    },
     "vehicle_NameRSI_Scorpius_Collector_Stealth": {
       "en": "RSI Scorpius Wikelo Sneak Special",
       "tr": "vehicle_NameRSI_Scorpius_Collector_Stealth="
-    },
-    "vehicle_NameVNCL_Mauler": {
-      "en": "Vanduul Mauler Destroyer",
-      "tr": "vehicle_NameVNCL_Mauler="
     },
     "vehicle_NameDRAK_Ironclad": {
       "en": "Drake Ironclad",
@@ -13511,6 +13355,18 @@
       "en": "Havoc Scattergun",
       "tr": "Havoc Scattergun"
     },
+    "_noloc_item_Hellion \"Adder Camo\" Pistol": {
+      "en": "Hellion \"Adder Camo\" Pistol",
+      "tr": "Hellion \"Adder Camo\" Pistol"
+    },
+    "_noloc_item_Hellion \"Copse Camo\" Pistol": {
+      "en": "Hellion \"Copse Camo\" Pistol",
+      "tr": "Hellion \"Copse Camo\" Pistol"
+    },
+    "_noloc_item_Hellion \"Dire Camo\" Pistol": {
+      "en": "Hellion \"Dire Camo\" Pistol",
+      "tr": "Hellion \"Dire Camo\" Pistol"
+    },
     "_noloc_item_Hellion \"Esquire\" Pistol": {
       "en": "Hellion \"Esquire\" Pistol",
       "tr": "Hellion \"Esquire\" Pistol"
@@ -13522,6 +13378,10 @@
     "_noloc_item_Hellion \"Primetime\" Pistol": {
       "en": "Hellion \"Primetime\" Pistol",
       "tr": "Hellion \"Primetime\" Pistol"
+    },
+    "_noloc_item_Hellion \"Urban Camo\" Pistol": {
+      "en": "Hellion \"Urban Camo\" Pistol",
+      "tr": "Hellion \"Urban Camo\" Pistol"
     },
     "_noloc_item_Hellion Pistol": {
       "en": "Hellion Pistol",
@@ -13691,6 +13551,14 @@
       "en": "MaxLift Tractor Beam",
       "tr": "MaxLift Tractor Beam"
     },
+    "_noloc_item_Model-K2 \"Adder Camo\" Rifle": {
+      "en": "Model-K2 \"Adder Camo\" Rifle",
+      "tr": "Model-K2 \"Adder Camo\" Rifle"
+    },
+    "_noloc_item_Model-K2 \"Copse Camo\" Rifle": {
+      "en": "Model-K2 \"Copse Camo\" Rifle",
+      "tr": "Model-K2 \"Copse Camo\" Rifle"
+    },
     "_noloc_item_Model-K2 \"Dark Gray\" Rifle": {
       "en": "Model-K2 \"Dark Gray\" Rifle",
       "tr": "Model-K2 \"Dark Gray\" Rifle"
@@ -13699,6 +13567,10 @@
       "en": "Model-K2 \"Dark Matter\" Rifle",
       "tr": "Model-K2 \"Dark Matter\" Rifle"
     },
+    "_noloc_item_Model-K2 \"Dire Camo\" Rifle": {
+      "en": "Model-K2 \"Dire Camo\" Rifle",
+      "tr": "Model-K2 \"Dire Camo\" Rifle"
+    },
     "_noloc_item_Model-K2 \"Metallic Gray\" Rifle": {
       "en": "Model-K2 \"Metallic Gray\" Rifle",
       "tr": "Model-K2 \"Metallic Gray\" Rifle"
@@ -13706,6 +13578,10 @@
     "_noloc_item_Model-K2 \"Red and Black\" Rifle": {
       "en": "Model-K2 \"Red and Black\" Rifle",
       "tr": "Model-K2 \"Red and Black\" Rifle"
+    },
+    "_noloc_item_Model-K2 \"Urban Camo\" Rifle": {
+      "en": "Model-K2 \"Urban Camo\" Rifle",
+      "tr": "Model-K2 \"Urban Camo\" Rifle"
     },
     "_noloc_item_Model-K2 Rifle": {
       "en": "Model-K2 Rifle",
@@ -14035,9 +13911,25 @@
       "en": "Singe Cannon (S3)",
       "tr": "Singe Cannon (S3)"
     },
+    "_noloc_item_Skarnov \"Ferrite\" Rifle": {
+      "en": "Skarnov \"Ferrite\" Rifle",
+      "tr": "Skarnov \"Ferrite\" Rifle"
+    },
     "_noloc_item_Skarnov \"Raider Camo\" Rifle": {
       "en": "Skarnov \"Raider Camo\" Rifle",
       "tr": "Skarnov \"Raider Camo\" Rifle"
+    },
+    "_noloc_item_Skarnov \"Relay\" Rifle": {
+      "en": "Skarnov \"Relay\" Rifle",
+      "tr": "Skarnov \"Relay\" Rifle"
+    },
+    "_noloc_item_Skarnov \"Sparkplug\" Rifle": {
+      "en": "Skarnov \"Sparkplug\" Rifle",
+      "tr": "Skarnov \"Sparkplug\" Rifle"
+    },
+    "_noloc_item_Skarnov Rifle": {
+      "en": "Skarnov Rifle",
+      "tr": "Skarnov Rifle"
     },
     "_noloc_item_Sledge I Mass Driver Cannon": {
       "en": "Sledge I Mass Driver Cannon",
@@ -14099,9 +13991,25 @@
       "en": "Vendetta HMG",
       "tr": "Vendetta HMG"
     },
+    "_noloc_item_Verdict \"Adder Camo\" LMG": {
+      "en": "Verdict \"Adder Camo\" LMG",
+      "tr": "Verdict \"Adder Camo\" LMG"
+    },
     "_noloc_item_Verdict \"Barricade\" LMG": {
       "en": "Verdict \"Barricade\" LMG",
       "tr": "Verdict \"Barricade\" LMG"
+    },
+    "_noloc_item_Verdict \"Copse Camo\" LMG": {
+      "en": "Verdict \"Copse Camo\" LMG",
+      "tr": "Verdict \"Copse Camo\" LMG"
+    },
+    "_noloc_item_Verdict \"Derivation\" LMG": {
+      "en": "Verdict \"Derivation\" LMG",
+      "tr": "Verdict \"Derivation\" LMG"
+    },
+    "_noloc_item_Verdict \"Dire Camo\" LMG": {
+      "en": "Verdict \"Dire Camo\" LMG",
+      "tr": "Verdict \"Dire Camo\" LMG"
     },
     "_noloc_item_Verdict \"Memoir\" LMG": {
       "en": "Verdict \"Memoir\" LMG",
@@ -14110,6 +14018,10 @@
     "_noloc_item_Verdict \"Rancor\" LMG": {
       "en": "Verdict \"Rancor\" LMG",
       "tr": "Verdict \"Rancor\" LMG"
+    },
+    "_noloc_item_Verdict \"Urban Camo\" LMG": {
+      "en": "Verdict \"Urban Camo\" LMG",
+      "tr": "Verdict \"Urban Camo\" LMG"
     },
     "_noloc_item_Verdict LMG": {
       "en": "Verdict LMG",
@@ -20151,6 +20063,14 @@
       "en": "Tungsten (Ore)",
       "tr": "items_commodities_tungsten_ore="
     },
+    "RepStanding_Rank0": {
+      "en": "Applicant",
+      "tr": "RepStanding_Rank0="
+    },
+    "RepStanding_Rank6": {
+      "en": "Rank VI",
+      "tr": "RepStanding_Rank6="
+    },
     "items_commodities_saldynium_ore": {
       "en": "Saldynium (Ore)",
       "tr": "items_commodities_saldynium_ore="
@@ -20199,25 +20119,29 @@
       "en": "Savrilium",
       "tr": "items_commodities_savrilium="
     },
-    "items_commodities_marokgem": {
-      "en": "Marok Gem",
-      "tr": "items_commodities_marokgem="
+    "items_commodities_pouchweed": {
+      "en": "Pouchweed",
+      "tr": "items_commodities_pouchweed="
+    },
+    "items_commodities_sunsetberry": {
+      "en": "Sunset Berries",
+      "tr": "items_commodities_sunsetberry="
+    },
+    "items_commodities_heartofthewoods": {
+      "en": "Heart of the Woods",
+      "tr": "items_commodities_heartofthewoods="
     },
     "items_commodities_gatalafungi": {
       "en": "Gatala Fungi",
       "tr": "items_commodities_gatalafungi="
     },
-    "items_commodities_pouchweed": {
-      "en": "Pouchweed",
-      "tr": "items_commodities_pouchweed="
+    "items_commodities_marokgem": {
+      "en": "Marok Gem",
+      "tr": "items_commodities_marokgem="
     },
     "items_commodities_quasigrazeregg": {
       "en": "Desert Quasi Grazer Egg",
       "tr": "items_commodities_quasigrazeregg="
-    },
-    "items_commodities_sunsetberry": {
-      "en": "Sunset Berries",
-      "tr": "items_commodities_sunsetberry="
     },
     "items_commodities_rantadung": {
       "en": "Ranta Dung",
@@ -20234,10 +20158,6 @@
     "items_commodities_amioshiplague": {
       "en": "Amioshi Plague",
       "tr": "items_commodities_amioshiplague="
-    },
-    "items_commodities_heartofthewoods": {
-      "en": "Heart of the Woods",
-      "tr": "items_commodities_heartofthewoods="
     },
     "items_commodities_quasigrazeregg_boreal": {
       "en": "Boreal Quasi Grazer Egg",
@@ -20270,6 +20190,10 @@
     "items_commodities_iodine": {
       "en": "Iodine",
       "tr": "items_commodities_iodine="
+    },
+    "items_commodities_type_plasmaFuel": {
+      "en": "Hydrogen Fuel",
+      "tr": "items_commodities_type_plasmaFuel="
     },
     "items_commodities_scrap": {
       "en": "Scrap",
@@ -20539,10 +20463,6 @@
       "en": "Beryl",
       "tr": "items_commodities_beryl="
     },
-    "items_commodities_hadanite": {
-      "en": "Hadanite",
-      "tr": "items_commodities_hadanite="
-    },
     "items_commodities_aslarite": {
       "en": "Aslarite",
       "tr": "items_commodities_aslarite="
@@ -20550,6 +20470,10 @@
     "items_commodities_torite": {
       "en": "Torite",
       "tr": "items_commodities_torite="
+    },
+    "items_commodities_hadanite": {
+      "en": "Hadanite",
+      "tr": "items_commodities_hadanite="
     },
     "items_commodities_lindinium": {
       "en": "Lindinium",
@@ -20711,6 +20635,42 @@
       "en": "Part of a mission chain",
       "tr": "Part of a mission chain"
     },
+    "scmdb_ui_tag_board": {
+      "en": "BOARD",
+      "tr": "BOARD"
+    },
+    "scmdb_ui_tag_notice": {
+      "en": "NOTICE",
+      "tr": "NOTICE"
+    },
+    "scmdb_ui_board_accept_at": {
+      "en": "Accept at",
+      "tr": "Accept at"
+    },
+    "scmdb_ui_board_also": {
+      "en": "also",
+      "tr": "also"
+    },
+    "scmdb_ui_board_reach": {
+      "en": "Reach",
+      "tr": "Reach"
+    },
+    "scmdb_ui_board_noticeboard": {
+      "en": "Noticeboard",
+      "tr": "Noticeboard"
+    },
+    "scmdb_ui_board_terminal": {
+      "en": "Guild terminal",
+      "tr": "Guild terminal"
+    },
+    "scmdb_ui_board_notice_note": {
+      "en": "Taken from the noticeboard, not in the mobiGlas.",
+      "tr": "Taken from the noticeboard, not in the mobiGlas."
+    },
+    "scmdb_ui_board_career_note": {
+      "en": "Taken at the guild terminal, not in the mobiGlas.",
+      "tr": "Taken at the guild terminal, not in the mobiGlas."
+    },
     "scmdb_ui_tag_min": {
       "en": "MIN",
       "tr": "MIN"
@@ -20791,6 +20751,18 @@
       "en": "Hiding recipes with non-returning materials. Click to clear.",
       "tr": "Hiding recipes with non-returning materials. Click to clear."
     },
+    "scmdb_ui_fab_dismantle_blacklist_note": {
+      "en": "Some materials in this recipe are on the dismantle blacklist - {materials} - and won't be recovered when you take the item apart.",
+      "tr": "Some materials in this recipe are on the dismantle blacklist - {materials} - and won't be recovered when you take the item apart."
+    },
+    "scmdb_ui_fab_dismantle_blacklist_note_tt": {
+      "en": "These materials won't be returned when you dismantle the crafted item. Plan your sourcing accordingly.",
+      "tr": "These materials won't be returned when you dismantle the crafted item. Plan your sourcing accordingly."
+    },
+    "scmdb_ui_fab_dismantle_blacklist_note_short": {
+      "en": "Some materials are blacklisted and won't be returned on dismantle.",
+      "tr": "Some materials are blacklisted and won't be returned on dismantle."
+    },
     "scmdb_ui_stat_fire_rate": {
       "en": "Fire Rate",
       "tr": "Fire Rate"
@@ -20799,9 +20771,41 @@
       "en": "DPS",
       "tr": "DPS"
     },
+    "scmdb_ui_stat_dmg_per_shot": {
+      "en": "Damage / Shot",
+      "tr": "Damage / Shot"
+    },
     "scmdb_ui_stat_phys_dmg_per_shot": {
       "en": "Physical Damage / Shot",
       "tr": "Physical Damage / Shot"
+    },
+    "scmdb_ui_stat_energy_dmg_per_shot": {
+      "en": "Energy Damage / Shot",
+      "tr": "Energy Damage / Shot"
+    },
+    "scmdb_ui_stat_distortion_dmg_per_shot": {
+      "en": "Distortion Damage / Shot",
+      "tr": "Distortion Damage / Shot"
+    },
+    "scmdb_ui_stat_thermal_dmg_per_shot": {
+      "en": "Thermal Damage / Shot",
+      "tr": "Thermal Damage / Shot"
+    },
+    "scmdb_ui_stat_biochemical_dmg_per_shot": {
+      "en": "Biochemical Damage / Shot",
+      "tr": "Biochemical Damage / Shot"
+    },
+    "scmdb_ui_stat_stun_dmg_per_shot": {
+      "en": "Stun Damage / Shot",
+      "tr": "Stun Damage / Shot"
+    },
+    "scmdb_ui_stat_detonation_suffix": {
+      "en": "(detonation)",
+      "tr": "(detonation)"
+    },
+    "scmdb_ui_stat_heat_per_shot": {
+      "en": "Heat / Shot",
+      "tr": "Heat / Shot"
     },
     "scmdb_ui_stat_recoil_pitch": {
       "en": "Recoil Pitch",
@@ -20838,6 +20842,406 @@
     "scmdb_ui_unit_ms": {
       "en": "m/s",
       "tr": "m/s"
+    },
+    "_noloc_manufacturer_ACOM": {
+      "en": "ACOM",
+      "tr": "ACOM"
+    },
+    "_noloc_manufacturer_Ace Astrogation": {
+      "en": "Ace Astrogation",
+      "tr": "Ace Astrogation"
+    },
+    "_noloc_manufacturer_Aegis Dynamics": {
+      "en": "Aegis Dynamics",
+      "tr": "Aegis Dynamics"
+    },
+    "_noloc_manufacturer_Amon & Reese Co.": {
+      "en": "Amon & Reese Co.",
+      "tr": "Amon & Reese Co."
+    },
+    "_noloc_manufacturer_Aopoa": {
+      "en": "Aopoa",
+      "tr": "Aopoa"
+    },
+    "_noloc_manufacturer_Apocalypse Arms": {
+      "en": "Apocalypse Arms",
+      "tr": "Apocalypse Arms"
+    },
+    "_noloc_manufacturer_Argo Astronautics": {
+      "en": "Argo Astronautics",
+      "tr": "Argo Astronautics"
+    },
+    "_noloc_manufacturer_ArmaMod": {
+      "en": "ArmaMod",
+      "tr": "ArmaMod"
+    },
+    "_noloc_manufacturer_Ascension Astro": {
+      "en": "Ascension Astro",
+      "tr": "Ascension Astro"
+    },
+    "_noloc_manufacturer_Banu": {
+      "en": "Banu",
+      "tr": "Banu"
+    },
+    "_noloc_manufacturer_Basilisk": {
+      "en": "Basilisk",
+      "tr": "Basilisk"
+    },
+    "_noloc_manufacturer_Behring": {
+      "en": "Behring",
+      "tr": "Behring"
+    },
+    "_noloc_manufacturer_Blue Triangle Inc.": {
+      "en": "Blue Triangle Inc.",
+      "tr": "Blue Triangle Inc."
+    },
+    "_noloc_manufacturer_CC's Conversions": {
+      "en": "CC's Conversions",
+      "tr": "CC's Conversions"
+    },
+    "_noloc_manufacturer_Caldera": {
+      "en": "Caldera",
+      "tr": "Caldera"
+    },
+    "_noloc_manufacturer_Chimera Communications": {
+      "en": "Chimera Communications",
+      "tr": "Chimera Communications"
+    },
+    "_noloc_manufacturer_Clark Defense Systems": {
+      "en": "Clark Defense Systems",
+      "tr": "Clark Defense Systems"
+    },
+    "_noloc_manufacturer_Curelife": {
+      "en": "Curelife",
+      "tr": "Curelife"
+    },
+    "_noloc_manufacturer_Doomsday": {
+      "en": "Doomsday",
+      "tr": "Doomsday"
+    },
+    "_noloc_manufacturer_Drake Interplanetary": {
+      "en": "Drake Interplanetary",
+      "tr": "Drake Interplanetary"
+    },
+    "_noloc_manufacturer_Esperia": {
+      "en": "Esperia",
+      "tr": "Esperia"
+    },
+    "_noloc_manufacturer_GNP": {
+      "en": "GNP",
+      "tr": "GNP"
+    },
+    "_noloc_manufacturer_Gallenson Tactical Systems": {
+      "en": "Gallenson Tactical Systems",
+      "tr": "Gallenson Tactical Systems"
+    },
+    "_noloc_manufacturer_Gemini": {
+      "en": "Gemini",
+      "tr": "Gemini"
+    },
+    "_noloc_manufacturer_Gorgon Defender Industries": {
+      "en": "Gorgon Defender Industries",
+      "tr": "Gorgon Defender Industries"
+    },
+    "_noloc_manufacturer_Greycat Industrial": {
+      "en": "Greycat Industrial",
+      "tr": "Greycat Industrial"
+    },
+    "_noloc_manufacturer_Gyson Inc.": {
+      "en": "Gyson Inc.",
+      "tr": "Gyson Inc."
+    },
+    "_noloc_manufacturer_Hardin Tactical": {
+      "en": "Hardin Tactical",
+      "tr": "Hardin Tactical"
+    },
+    "_noloc_manufacturer_Hedeby Gunworks": {
+      "en": "Hedeby Gunworks",
+      "tr": "Hedeby Gunworks"
+    },
+    "_noloc_manufacturer_J-Span": {
+      "en": "J-Span",
+      "tr": "J-Span"
+    },
+    "_noloc_manufacturer_Joker Engineering": {
+      "en": "Joker Engineering",
+      "tr": "Joker Engineering"
+    },
+    "_noloc_manufacturer_Juno Starwerk": {
+      "en": "Juno Starwerk",
+      "tr": "Juno Starwerk"
+    },
+    "_noloc_manufacturer_Kastak Arms": {
+      "en": "Kastak Arms",
+      "tr": "Kastak Arms"
+    },
+    "_noloc_manufacturer_Kilgore and Poole": {
+      "en": "Kilgore and Poole",
+      "tr": "Kilgore and Poole"
+    },
+    "_noloc_manufacturer_Klaus & Werner": {
+      "en": "Klaus & Werner",
+      "tr": "Klaus & Werner"
+    },
+    "_noloc_manufacturer_KnightBridge Arms": {
+      "en": "KnightBridge Arms",
+      "tr": "KnightBridge Arms"
+    },
+    "_noloc_manufacturer_Kroneg": {
+      "en": "Kroneg",
+      "tr": "Kroneg"
+    },
+    "_noloc_manufacturer_Kruger Intergalactic": {
+      "en": "Kruger Intergalactic",
+      "tr": "Kruger Intergalactic"
+    },
+    "_noloc_manufacturer_LBCO": {
+      "en": "LBCO",
+      "tr": "LBCO"
+    },
+    "_noloc_manufacturer_Lightning Power Ltd.": {
+      "en": "Lightning Power Ltd.",
+      "tr": "Lightning Power Ltd."
+    },
+    "_noloc_manufacturer_Musashi Industrial & Starflight Concern": {
+      "en": "Musashi Industrial & Starflight Concern",
+      "tr": "Musashi Industrial & Starflight Concern"
+    },
+    "_noloc_manufacturer_NV-TAC": {
+      "en": "NV-TAC",
+      "tr": "NV-TAC"
+    },
+    "_noloc_manufacturer_Nav-E7 Gadgets": {
+      "en": "Nav-E7 Gadgets",
+      "tr": "Nav-E7 Gadgets"
+    },
+    "_noloc_manufacturer_Origin Jumpworks": {
+      "en": "Origin Jumpworks",
+      "tr": "Origin Jumpworks"
+    },
+    "_noloc_manufacturer_PH Associated Science and Development": {
+      "en": "PH Associated Science and Development",
+      "tr": "PH Associated Science and Development"
+    },
+    "_noloc_manufacturer_Quirinus Tech": {
+      "en": "Quirinus Tech",
+      "tr": "Quirinus Tech"
+    },
+    "_noloc_manufacturer_RAMP Corporation": {
+      "en": "RAMP Corporation",
+      "tr": "RAMP Corporation"
+    },
+    "_noloc_manufacturer_Roussimoff Rehabilitation Systems": {
+      "en": "Roussimoff Rehabilitation Systems",
+      "tr": "Roussimoff Rehabilitation Systems"
+    },
+    "_noloc_manufacturer_Sakura Sun": {
+      "en": "Sakura Sun",
+      "tr": "Sakura Sun"
+    },
+    "_noloc_manufacturer_Seal Corporation": {
+      "en": "Seal Corporation",
+      "tr": "Seal Corporation"
+    },
+    "_noloc_manufacturer_Syang Fabrication": {
+      "en": "Syang Fabrication",
+      "tr": "Syang Fabrication"
+    },
+    "_noloc_manufacturer_Tarsus": {
+      "en": "Tarsus",
+      "tr": "Tarsus"
+    },
+    "_noloc_manufacturer_Tehachapi": {
+      "en": "Tehachapi",
+      "tr": "Tehachapi"
+    },
+    "_noloc_manufacturer_Thermyte Concern": {
+      "en": "Thermyte Concern",
+      "tr": "Thermyte Concern"
+    },
+    "_noloc_manufacturer_Tyler Design & Tech": {
+      "en": "Tyler Design & Tech",
+      "tr": "Tyler Design & Tech"
+    },
+    "_noloc_manufacturer_UltiFlex": {
+      "en": "UltiFlex",
+      "tr": "UltiFlex"
+    },
+    "_noloc_manufacturer_VOLT": {
+      "en": "VOLT",
+      "tr": "VOLT"
+    },
+    "_noloc_manufacturer_Virgil": {
+      "en": "Virgil",
+      "tr": "Virgil"
+    },
+    "_noloc_manufacturer_Wei-Tek": {
+      "en": "Wei-Tek",
+      "tr": "Wei-Tek"
+    },
+    "_noloc_manufacturer_Wen/Cassel Propulsion": {
+      "en": "Wen/Cassel Propulsion",
+      "tr": "Wen/Cassel Propulsion"
+    },
+    "_noloc_manufacturer_WillsOp": {
+      "en": "WillsOp",
+      "tr": "WillsOp"
+    },
+    "_noloc_manufacturer_Yorm": {
+      "en": "Yorm",
+      "tr": "Yorm"
+    },
+    "_noloc_firemode_Charge": {
+      "en": "Charge",
+      "tr": "Charge"
+    },
+    "_noloc_firemode_Damage Beam": {
+      "en": "Damage Beam",
+      "tr": "Damage Beam"
+    },
+    "_noloc_firemode_Detach": {
+      "en": "Detach",
+      "tr": "Detach"
+    },
+    "_noloc_firemode_Rapid": {
+      "en": "Rapid",
+      "tr": "Rapid"
+    },
+    "_noloc_firemode_Sequence": {
+      "en": "Sequence",
+      "tr": "Sequence"
+    },
+    "_noloc_firemode_Shotgun": {
+      "en": "Shotgun",
+      "tr": "Shotgun"
+    },
+    "_noloc_firemode_Single": {
+      "en": "Single",
+      "tr": "Single"
+    },
+    "_noloc_firemode_sequence": {
+      "en": "sequence",
+      "tr": "sequence"
+    },
+    "_noloc_range_Long": {
+      "en": "Long",
+      "tr": "Long"
+    },
+    "_noloc_range_Short": {
+      "en": "Short",
+      "tr": "Short"
+    },
+    "_noloc_stat_Beam Force": {
+      "en": "Beam Force",
+      "tr": "Beam Force"
+    },
+    "_noloc_stat_Coolant Rating": {
+      "en": "Coolant Rating",
+      "tr": "Coolant Rating"
+    },
+    "_noloc_stat_Craft Speed": {
+      "en": "Craft Speed",
+      "tr": "Craft Speed"
+    },
+    "_noloc_stat_Damage Mitigation": {
+      "en": "Damage Mitigation",
+      "tr": "Damage Mitigation"
+    },
+    "_noloc_stat_Dismantle Efficiency": {
+      "en": "Dismantle Efficiency",
+      "tr": "Dismantle Efficiency"
+    },
+    "_noloc_stat_Efficiency": {
+      "en": "Efficiency",
+      "tr": "Efficiency"
+    },
+    "_noloc_stat_Full Strength Dist.": {
+      "en": "Full Strength Dist.",
+      "tr": "Full Strength Dist."
+    },
+    "_noloc_stat_Impact Force": {
+      "en": "Impact Force",
+      "tr": "Impact Force"
+    },
+    "_noloc_stat_Integrity": {
+      "en": "Integrity",
+      "tr": "Integrity"
+    },
+    "_noloc_stat_Laser Power": {
+      "en": "Laser Power",
+      "tr": "Laser Power"
+    },
+    "_noloc_stat_Max Temp": {
+      "en": "Max Temp",
+      "tr": "Max Temp"
+    },
+    "_noloc_stat_Max. Assist Distance": {
+      "en": "Max. Assist Distance",
+      "tr": "Max. Assist Distance"
+    },
+    "_noloc_stat_Max. Distance": {
+      "en": "Max. Distance",
+      "tr": "Max. Distance"
+    },
+    "_noloc_stat_Max. Shield Strength": {
+      "en": "Max. Shield Strength",
+      "tr": "Max. Shield Strength"
+    },
+    "_noloc_stat_Max. Volume": {
+      "en": "Max. Volume",
+      "tr": "Max. Volume"
+    },
+    "_noloc_stat_Min Temp": {
+      "en": "Min Temp",
+      "tr": "Min Temp"
+    },
+    "_noloc_stat_Min. Assist Distance": {
+      "en": "Min. Assist Distance",
+      "tr": "Min. Assist Distance"
+    },
+    "_noloc_stat_Power Pips": {
+      "en": "Power Pips",
+      "tr": "Power Pips"
+    },
+    "_noloc_stat_Quantum Fuel Burn": {
+      "en": "Quantum Fuel Burn",
+      "tr": "Quantum Fuel Burn"
+    },
+    "_noloc_stat_Quantum Speed": {
+      "en": "Quantum Speed",
+      "tr": "Quantum Speed"
+    },
+    "_noloc_stat_Radiation Capacity": {
+      "en": "Radiation Capacity",
+      "tr": "Radiation Capacity"
+    },
+    "_noloc_stat_Radiation Dissipation": {
+      "en": "Radiation Dissipation",
+      "tr": "Radiation Dissipation"
+    },
+    "_noloc_stat_Radius": {
+      "en": "Radius",
+      "tr": "Radius"
+    },
+    "_noloc_stat_Recoil Handling": {
+      "en": "Recoil Handling",
+      "tr": "Recoil Handling"
+    },
+    "_noloc_stat_Recoil Kick": {
+      "en": "Recoil Kick",
+      "tr": "Recoil Kick"
+    },
+    "_noloc_stat_Recoil Smoothness": {
+      "en": "Recoil Smoothness",
+      "tr": "Recoil Smoothness"
+    },
+    "_noloc_stat_Reload Speed": {
+      "en": "Reload Speed",
+      "tr": "Reload Speed"
+    },
+    "_noloc_stat_Speed": {
+      "en": "Speed",
+      "tr": "Speed"
     }
   }
 }
